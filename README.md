@@ -17,6 +17,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0160-intersection-of-two-linked-lists](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Math
 |  |
 | ------- |
@@ -27,6 +28,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0169-majority-element](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0169-majority-element) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -55,4 +57,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0169-majority-element) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
