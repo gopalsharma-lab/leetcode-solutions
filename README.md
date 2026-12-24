@@ -64,6 +64,7 @@
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Tree
