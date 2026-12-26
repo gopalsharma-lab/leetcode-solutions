@@ -7,6 +7,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0169-majority-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -31,6 +32,7 @@
 | [0169-majority-element](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0169-majority-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -52,6 +54,7 @@
 | [0169-majority-element](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0169-majority-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -83,4 +86,8 @@
 |  |
 | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
