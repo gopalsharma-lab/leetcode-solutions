@@ -25,6 +25,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -70,6 +71,7 @@
 | [0058-length-of-last-word](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -90,4 +92,5 @@
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
