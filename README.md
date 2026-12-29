@@ -30,6 +30,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0136-single-number](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0169-majority-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -93,4 +94,8 @@
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
