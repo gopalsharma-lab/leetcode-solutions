@@ -6,6 +6,7 @@
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
@@ -34,6 +35,7 @@
 | [0136-single-number](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0169-majority-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
@@ -64,6 +66,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -74,6 +77,7 @@
 | ------- |
 | [0058-length-of-last-word](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Tree
