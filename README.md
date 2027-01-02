@@ -6,6 +6,7 @@
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0169-majority-element) |
+| [1796-second-largest-digit-in-a-string](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
@@ -76,6 +77,7 @@
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/0058-length-of-last-word) |
+| [1796-second-largest-digit-in-a-string](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gopalsharma-lab/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
